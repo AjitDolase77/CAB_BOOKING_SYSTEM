@@ -2,7 +2,7 @@
 
 // Pages Overview:
 
-src/
+src
 ├── App.jsx
 ├── main.jsx
 ├── router.jsx
